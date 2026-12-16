@@ -22,9 +22,6 @@ if len(password) > 7  :
                 break  
 elif len(password) <= 7   :
     print("PASSWORD IS WEAK BECAUSE LENTGH OF PASSWORD IS NOT LONGER :")   
-else:
-    print("PASSWORD IS WEAK")
-
 upper_count = 0 
 lower_count = 0 
 special_count = 0
@@ -39,7 +36,7 @@ for char in password :
     else :
         special_count += 1
 
-if weak not in password or strong_password in password :
+elif weak not in password or strong_password in password :
     print(f"YOUR PASSWORD HAVE \n {number_count} NUMBERS AND \n {upper_count} UPPERCASE LETTER  AND YOUR PASSOWRD HAVE \n {lower_count} LOWERCASE LETTER \n AND {special_count} SPECIAL CHARACTERS :") 
     print("WE HAVE A LAYER OF SECURITY FOR YOUR PASSWORD :")
     print("WE HAVE TOTAL THREE LAYERS OF SECURITY FOR YOUR PASSWORD :")
