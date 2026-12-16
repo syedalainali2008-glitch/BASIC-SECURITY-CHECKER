@@ -5,7 +5,6 @@ password = str(input("ENTER YOUR PASSWORD:"))
 for i in range( 1 , 5 , 1) :
     print("PROCESSING YOUR PASSWORD ...")
 weak_password = ['123456' , 'PASSWORD' , 'ADMIN' , 'NAME' , 'admin' , 'name' , 'password' , "HI" , "HELLO" , "hi" , "hello" , "1234" , "12345" , "1234567" , "12345678" , "123456789" , "1234567890" , "qwerty" , "captain america " , "THOR" , "iron man" , "iloveyou" , "I LOVE YOU" ,"i love you" ,"ILOVEYOU", "welcome" , "monkey" , "dragon" , "sunshine" , "princess" , "football" , "baseball" , "superman" , "PRINCESS" ,'FOOTBALL' , "DRAGON" , 'BASEBALL' , 'SUNSHINE' , 'CAPTAIN AMERICA' , 'IRON MAN' , 'WELCOME' , '11223344' , 'PAKISTAN' , 'PAKISTAN123' , 'HYDERABAD' , 'QWERTYUIOP' , 'QWERTY' ]
-strong_password = ['Mango#Table92!Cloud' , 'Green-cycle$53&Moon', 'Tiger!99_Lamp@Star' , 'P@k1st@n_L0v3#88']
 
 for weak in weak_password :
     if weak in password :
@@ -36,7 +35,7 @@ for char in password :
     else :
         special_count += 1
 
-elif weak not in password or strong_password in password :
+elif weak not in password :
     print(f"YOUR PASSWORD HAVE \n {number_count} NUMBERS AND \n {upper_count} UPPERCASE LETTER  AND YOUR PASSOWRD HAVE \n {lower_count} LOWERCASE LETTER \n AND {special_count} SPECIAL CHARACTERS :") 
     print("WE HAVE A LAYER OF SECURITY FOR YOUR PASSWORD :")
     print("WE HAVE TOTAL THREE LAYERS OF SECURITY FOR YOUR PASSWORD :")
